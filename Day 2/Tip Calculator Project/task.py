@@ -1,0 +1,6 @@
+print("Welcome to the Tip Calculator!")
+total_bill = float(input("What was the total bill? $"))
+tip = int(input("How much % of tip would you like to give? 10, 12 or 15? "))
+share_count = int(input("How many shares would you like? "))
+share_amount = round((total_bill * (1+tip/100) / share_count), 2)
+print(f"Each person should pay: ${share_amount}")
